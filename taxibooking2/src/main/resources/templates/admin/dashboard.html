@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        h1 {
+            background-color: #004aad;
+            color: white;
+            padding: 20px;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #0078d7;
+        }
+
+        a {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #0078d7;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            margin: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+        a:hover {
+            background-color: #005bb5;
+        }
+
+        a:last-child {
+            background-color: #d9534f;
+        }
+
+        a:last-child:hover {
+            background-color: #b52b27;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 th:text="${message}"></h2>
+    <h1>Welcome TO Admin Panel</h1>
+
+    <a href="readAllContacts">Read all Contacts</a><br><br>
+    <a href="readAllBookings">Read all Bookings</a><br><br>
+    <a href="addService">Add Service</a><br><br>
+    <a href="changeCredentials">Change Credentials</a><br><br>
+    <a href="/dologout">Logout</a>
+
+</body>
+</html>
